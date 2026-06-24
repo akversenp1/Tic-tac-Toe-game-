@@ -1,0 +1,6 @@
+{
+  "name": "XOXO दोस्ताना",
+  "description": "A beautiful, modern Tic Tac Toe app with Hindi and English support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
